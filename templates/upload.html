@@ -1,0 +1,12 @@
+{% extends 'main.html' %}
+
+{% block main %}
+<div class="uploadForm">
+    <form action="{{ url_for('upload') }}" method="post" enctype="multipart/form-data">
+        <span class="browseButton">
+            BROWSE: <input type="file" name="image">
+        </span>
+        <br><input type="submit" value="GENERATE IMAGE" class="submitButton">
+    </form>
+</div>
+{% endblock %}
